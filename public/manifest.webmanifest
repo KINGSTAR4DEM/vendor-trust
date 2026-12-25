@@ -1,0 +1,21 @@
+{
+  "id": "/",
+  "name": "Vendor Trust",
+  "short_name": "Vendor Trust",
+  "description": "Check vendor before you pay. Community-powered buyer protection.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f8faf7",
+  "theme_color": "#19563f",
+  "categories": ["shopping", "finance", "social"],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
